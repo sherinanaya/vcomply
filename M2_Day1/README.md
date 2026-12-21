@@ -4,7 +4,7 @@
 
 This project contains eight HTML and CSS practice sets completed as part of the Milestone 2 Day 1 assignment. The exercises are based on the concepts and examples covered in the HTML and CSS cheat sheet.
 
-The objective is to practise HTML structure, CSS styling, layouts, positioning, flexbox, responsive design and animations through simple webpages.
+The aim of this project is to practise creating webpages and applying different CSS properties through simple exercises.
 
 ## Practice Sets
 
@@ -57,24 +57,21 @@ vcomply/
 
 1. Clone or download this repository.
 2. Open the project folder.
-3. Navigate to `M2_Day1` (Milestone_Day1).
-4. Open the required Practice Set folder.
-5. Double-click its `index.html` file to open it in a web browser.
-6. The corresponding `style.css` file is linked to the HTML page and applies the styling.
+3. Navigate to the `M2_Day1` folder.
+4. Open the folder of the practice set you want to view.
+5. Open its `index.html` file in a web browser.
+6. The linked `style.css` file will apply the styling to the webpage.
 
-Each practice set can be opened and tested independently.
+Each practice set can be opened and viewed independently.
 
 ## Git Commands
 
-GitHub Desktop was used to manage the repository and perform Git operations such as committing changes, creating commit history and pushing updates to GitHub.
+GitHub Desktop was used to manage the repository, track changes, create commits and push updates to GitHub.
 
-The equivalent Git commands are listed below:
+The following are the equivalent Git commands used for these operations:
 
 ```bash
-# Create a local Git repository
-git init
-
-# Check the current repository status
+# Check the repository status
 git status
 
 # Add files to staging
@@ -83,24 +80,26 @@ git add .
 # Commit the changes
 git commit -m "Complete CSS Practice Set 1"
 
-# Connect the local repository to GitHub
-git remote add origin <repository-url>
+# Push commits to GitHub
+git push origin main
 
-# Push the commits to GitHub
-git push -u origin main
-
-# View the commit history
+# View commit history
 git log --oneline
+
+# Check the connected GitHub repository
+git remote -v
+```
 
 ## Key Learnings
 
-Through these practice sets, I gained practical experience with:
--Create webpages using HTML and style them using different CSS methods.
--Work with colours, text, borders, spacing and different page layouts.
--Use flexbox to arrange and align elements on a webpage.
--Understand positioning and use z-index to place elements correctly.
--Make webpages responsive using media queries and add animations using CSS.
--Use Git and GitHub to manage my work, save changes through commits and push my code to a repository.
+Through these practice sets, I learned how to:
+
+- Create webpages using HTML and style them using different CSS methods.
+- Work with colours, text, borders, spacing and different page layouts.
+- Use flexbox to arrange and align elements on a webpage.
+- Understand positioning and use z-index to place elements correctly.
+- Make webpages responsive using media queries and add animations using CSS.
+- Use Git and GitHub to manage my work, save changes through commits and push my code to a repository.
 
 ## Technologies Used
 
