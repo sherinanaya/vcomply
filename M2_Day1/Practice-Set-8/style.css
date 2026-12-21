@@ -1,0 +1,29 @@
+
+body {
+    text-align: center;
+    padding-top: 50px;
+}
+
+.loader {
+    height: 100px;
+    width: 100px;
+
+    border: 10px solid lightgray;
+    border-top: 10px solid blue;
+
+    border-radius: 50%;
+
+    margin: 50px auto;
+
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
