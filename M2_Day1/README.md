@@ -2,7 +2,7 @@
 
 ## Project Description
 
-This project contains eight HTML and CSS practice sets completed as part of the M2 Day 1 assignment. The exercises are based on the concepts and examples covered in the HTML and CSS cheat sheet.
+This project contains eight HTML and CSS practice sets completed as part of the Milestone 2 Day 1 assignment. The exercises are based on the concepts and examples covered in the HTML and CSS cheat sheet.
 
 The objective is to practise HTML structure, CSS styling, layouts, positioning, flexbox, responsive design and animations through simple webpages.
 
@@ -55,11 +55,9 @@ vcomply/
 
 ## How to Run the Project
 
-No additional software or dependencies are required to view the practice webpages.
-
 1. Clone or download this repository.
 2. Open the project folder.
-3. Navigate to `M2_Day1`.
+3. Navigate to `M2_Day1` (Milestone_Day1).
 4. Open the required Practice Set folder.
 5. Double-click its `index.html` file to open it in a web browser.
 6. The corresponding `style.css` file is linked to the HTML page and applies the styling.
@@ -93,29 +91,16 @@ git push -u origin main
 
 # View the commit history
 git log --oneline
-```
-
-For an already cloned repository, the following commands can be used to stage, commit and push subsequent changes:
-
-```bash
-git status
-git add .
-git commit -m "Complete CSS Practice Set 2"
-git push origin main
-```
 
 ## Key Learnings
 
 Through these practice sets, I gained practical experience with:
-
-- Structuring webpages using HTML elements.
-- Applying CSS using inline, internal and external stylesheets.
-- Working with CSS selectors, text properties, colours, borders and spacing.
-- Creating layouts using display properties and flexbox.
-- Understanding fixed positioning and the use of z-index.
-- Making webpages responsive using media queries.
-- Creating animations using CSS keyframes and animation properties.
-- Understanding basic Git workflows, commits, repository management and pushing code to GitHub.
+-Create webpages using HTML and style them using different CSS methods.
+-Work with colours, text, borders, spacing and different page layouts.
+-Use flexbox to arrange and align elements on a webpage.
+-Understand positioning and use z-index to place elements correctly.
+-Make webpages responsive using media queries and add animations using CSS.
+-Use Git and GitHub to manage my work, save changes through commits and push my code to a repository.
 
 ## Technologies Used
 
