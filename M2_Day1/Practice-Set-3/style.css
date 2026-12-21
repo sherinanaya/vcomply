@@ -23,6 +23,12 @@
     font-weight: bold;
 }
 
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
 .search {
     display: flex;
     width: 200px;
