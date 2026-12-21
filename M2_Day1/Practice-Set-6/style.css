@@ -1,0 +1,55 @@
+
+.navbar {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    background-color: #0f1111;
+    padding: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.outer {
+    height: 300px;
+    width: 400px;
+    background-color: lightblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner {
+    height: 100px;
+    width: 150px;
+    background-color: orange;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.alignment-container {
+    height: 200px;
+    width: 400px;
+    background-color: lightgray;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.item {
+    height: 50px;
+    width: 70px;
+    background-color: lightgreen;
+    text-align: center;
+}
+
+.special {
+    align-self: flex-end;
+}
