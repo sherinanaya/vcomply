@@ -1,9 +1,8 @@
 const students = [
-  { name: "Sherin", marks: 52 },
-  { name: "Sharon", marks: 98 },
-  { name: "Jeffry", marks: 67 }
+  { name: "Ravi", marks: 72 },
+  { name: "Sara", marks: 35 },
+  { name: "John", marks: 90 }
 ];
-
 console.log("Question 1");
 const passed = students.filter(s => s.marks >= 40).map(s => s.name);
 console.log("Students who passed:", passed);
