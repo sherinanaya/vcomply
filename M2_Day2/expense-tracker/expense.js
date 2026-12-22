@@ -1,9 +1,5 @@
-
-// Key used to store expenses in localStorage
 const KEY = "exp";
 
-
-// Load saved expenses
 export function loadExpenses() {
 
     const savedExp = localStorage.getItem(KEY);
@@ -12,8 +8,6 @@ export function loadExpenses() {
 
 }
 
-
-// Save expenses in localStorage
 export function saveExpenses(exp) {
 
     localStorage.setItem(KEY, JSON.stringify(exp));
@@ -21,7 +15,6 @@ export function saveExpenses(exp) {
 }
 
 
-// Add a new expense
 export function addExpense(exp, description, amt, cat) {
 
     if (description.trim() === "") {
@@ -43,16 +36,12 @@ export function addExpense(exp, description, amt, cat) {
 
 }
 
-
-// Delete an expense
 export function deleteExpense(exp, id) {
 
     return exp.filter(item => item.id !== id);
 
 }
 
-
-// Calculate total expenses
 export function calculateTotal(exp) {
 
     return exp.reduce((total, item) => total + item.amount, 0);
